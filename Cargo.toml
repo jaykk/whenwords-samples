@@ -1,0 +1,15 @@
+[package]
+name = "whenwords"
+version = "0.1.0"
+edition = "2021"
+description = "A relative time formatting library - Rust implementation"
+license = "MIT"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "1.0"
+regex = "1.10"
+lazy_static = "1.4"
+
+[dev-dependencies]
+mutants = "0.0.3"
